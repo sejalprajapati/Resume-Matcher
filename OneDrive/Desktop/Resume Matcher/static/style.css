@@ -1,0 +1,243 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1120;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background: #111b30;
+    padding: 18px 0;
+    border-bottom: 1px solid #26344c;
+}
+
+.brand-icon {
+    background: #2563eb;
+    padding: 7px 10px;
+    border-radius: 8px;
+    margin-right: 8px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    color: #94a3b8;
+    margin-top: 15px;
+}
+
+.panel,
+.stat-card {
+    background: #141f33;
+    border: 1px solid #293750;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.form-control {
+    background: #0c172a;
+    color: white;
+    border: 1px solid #34445e;
+}
+
+.form-control:focus {
+    background: #0c172a;
+    color: white;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px #3b82f633;
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+.job-input {
+    min-height: 220px;
+    resize: vertical;
+}
+
+.upload-area {
+    display: block;
+    text-align: center;
+    padding: 35px 15px;
+    background: #0c172a;
+    border: 2px dashed #3b82f6;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-area:hover,
+.drag-active {
+    background: #172d4d;
+}
+
+.upload-area p,
+.feature small {
+    color: #94a3b8;
+}
+
+.upload-icon {
+    font-size: 42px;
+    color: #60a5fa;
+    margin-bottom: 10px;
+}
+
+.analyze-btn {
+    padding: 13px;
+    font-weight: bold;
+    background: #2563eb;
+    border: none;
+}
+
+.analyze-btn:hover {
+    background: #1d4ed8;
+}
+
+.feature {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #293750;
+}
+
+.feature span {
+    color: #60a5fa;
+    font-weight: bold;
+}
+
+.feature small {
+    display: block;
+    margin-top: 4px;
+}
+
+.format {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.format span,
+.file-item {
+    background: #20304a;
+    padding: 9px 13px;
+    border-radius: 8px;
+    color: #93c5fd;
+}
+
+.file-item {
+    margin-bottom: 7px;
+    font-size: 13px;
+}
+
+.stat-card small {
+    color: #94a3b8;
+}
+
+.stat-card h2 {
+    color: #60a5fa;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.table {
+    color: #e2e8f0;
+    --bs-table-bg: transparent;
+    --bs-table-color: #e2e8f0;
+}
+
+.table thead th {
+    color: #93c5fd;
+    border-bottom: 1px solid #34445e;
+    white-space: nowrap;
+}
+
+.table td {
+    border-color: #293750;
+}
+
+.rank-badge {
+    background: #203b63;
+    color: #93c5fd;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.progress {
+    height: 7px;
+    background: #293750;
+}
+
+.progress-bar {
+    background: #3b82f6;
+}
+
+.candidate-detail {
+    background: #0c172a;
+    border: 1px solid #293750;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 10px 0;
+}
+
+.score-box {
+    background: #182840;
+    padding: 15px;
+    border-radius: 9px;
+}
+
+.score-box small {
+    color: #94a3b8;
+}
+
+.score-box h4 {
+    color: #60a5fa;
+    margin-top: 8px;
+}
+
+.skill-tag {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    margin: 4px;
+    font-size: 12px;
+}
+
+.matched {
+    background: #123e34;
+    color: #6ee7b7;
+}
+
+.missing {
+    background: #47252b;
+    color: #fca5a5;
+}
+
+footer {
+    color: #64748b;
+}
+
+@media (max-width: 768px) {
+    .panel {
+        padding: 18px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
